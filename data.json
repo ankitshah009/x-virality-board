@@ -2,7 +2,7 @@
   "title": "Daily X narrative digest — 2026-12-20",
   "date": "2026-12-20",
   "timezone": "America/Los_Angeles",
-  "updated": "2026-12-20T04:28:51-08:00",
+  "updated": "2026-12-20T04:30:00-08:00",
   "brand_title": "Aubric · X Virality Score",
   "brand_handle": "@ankitshah_ai",
   "hits": [
@@ -618,22 +618,225 @@
       "2026-12-19",
       "2026-12-20"
     ],
-    "month_days_included": [],
+    "month_days_included": [
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-19",
+      "2026-12-20"
+    ],
     "week": {
       "label": "Rolling week · Dec 14–Dec 20",
       "range": [
         "2026-12-14",
         "2026-12-20"
       ],
-      "entries": []
+      "entries": [
+        {
+          "handle": "@sama",
+          "name": "Sam Altman",
+          "hits": 16,
+          "days": 6,
+          "views": 20626572,
+          "best": 2343623,
+          "best_url": "https://x.com/sama/status/2133338112294302061"
+        },
+        {
+          "handle": "@OfficialLoganK",
+          "name": "Logan Kilpatrick",
+          "hits": 21,
+          "days": 7,
+          "views": 12159124,
+          "best": 3906106,
+          "best_url": "https://x.com/OfficialLoganK/status/2132955991616741488"
+        },
+        {
+          "handle": "@garrytan",
+          "name": "Garry Tan",
+          "hits": 37,
+          "days": 7,
+          "views": 6028643,
+          "best": 3297133,
+          "best_url": "https://x.com/garrytan/status/2133008288535216335"
+        },
+        {
+          "handle": "@rauchg",
+          "name": "Guillermo Rauch",
+          "hits": 42,
+          "days": 7,
+          "views": 3168939,
+          "best": 483123,
+          "best_url": "https://x.com/rauchg/status/2132615010811851148"
+        },
+        {
+          "handle": "@gregisenberg",
+          "name": "GREG ISENBERG",
+          "hits": 26,
+          "days": 7,
+          "views": 2844061,
+          "best": 638084,
+          "best_url": "https://x.com/gregisenberg/status/2134031580272238781"
+        },
+        {
+          "handle": "@AlexHormozi",
+          "name": "Alex Hormozi",
+          "hits": 14,
+          "days": 6,
+          "views": 1660906,
+          "best": 241639,
+          "best_url": "https://x.com/AlexHormozi/status/2133939191776186651"
+        },
+        {
+          "handle": "@levie",
+          "name": "Aaron Levie",
+          "hits": 12,
+          "days": 7,
+          "views": 850827,
+          "best": 173747,
+          "best_url": "https://x.com/levie/status/2134193749857042681"
+        },
+        {
+          "handle": "@dickiebush",
+          "name": "Dickie Bush",
+          "hits": 34,
+          "days": 7,
+          "views": 591910,
+          "best": 83958,
+          "best_url": "https://x.com/dickiebush/status/2133572675008393292"
+        },
+        {
+          "handle": "@dharmesh",
+          "name": "dharmesh",
+          "hits": 20,
+          "days": 7,
+          "views": 277754,
+          "best": 50696,
+          "best_url": "https://x.com/dharmesh/status/2132191509047128157"
+        },
+        {
+          "handle": "@andrewchen",
+          "name": "andrew chen",
+          "hits": 6,
+          "days": 4,
+          "views": 164774,
+          "best": 40612,
+          "best_url": "https://x.com/andrewchen/status/2132256196736495731"
+        }
+      ]
     },
     "month": {
-      "label": "December 2026 · from Oct 19",
+      "label": "December 2026 · Dec 1–Dec 20",
       "range": [
-        "2026-10-19",
+        "2026-12-01",
         "2026-12-20"
       ],
-      "entries": []
+      "entries": [
+        {
+          "handle": "@sama",
+          "name": "Sam Altman",
+          "hits": 37,
+          "days": 12,
+          "views": 53558273,
+          "best": 4604268,
+          "best_url": "https://x.com/sama/status/2129644484980085159"
+        },
+        {
+          "handle": "@OfficialLoganK",
+          "name": "Logan Kilpatrick",
+          "hits": 41,
+          "days": 19,
+          "views": 24379361,
+          "best": 3906106,
+          "best_url": "https://x.com/OfficialLoganK/status/2132955991616741488"
+        },
+        {
+          "handle": "@gregisenberg",
+          "name": "GREG ISENBERG",
+          "hits": 74,
+          "days": 20,
+          "views": 13897246,
+          "best": 2634559,
+          "best_url": "https://x.com/gregisenberg/status/2128546860163879229"
+        },
+        {
+          "handle": "@garrytan",
+          "name": "Garry Tan",
+          "hits": 133,
+          "days": 20,
+          "views": 11379600,
+          "best": 3297133,
+          "best_url": "https://x.com/garrytan/status/2133008288535216335"
+        },
+        {
+          "handle": "@rauchg",
+          "name": "Guillermo Rauch",
+          "hits": 126,
+          "days": 20,
+          "views": 10771218,
+          "best": 483123,
+          "best_url": "https://x.com/rauchg/status/2132615010811851148"
+        },
+        {
+          "handle": "@AlexHormozi",
+          "name": "Alex Hormozi",
+          "hits": 58,
+          "days": 19,
+          "views": 6435607,
+          "best": 305138,
+          "best_url": "https://x.com/AlexHormozi/status/2131444025232339144"
+        },
+        {
+          "handle": "@levie",
+          "name": "Aaron Levie",
+          "hits": 30,
+          "days": 20,
+          "views": 2059526,
+          "best": 220894,
+          "best_url": "https://x.com/levie/status/2129770794431746428"
+        },
+        {
+          "handle": "@dickiebush",
+          "name": "Dickie Bush",
+          "hits": 100,
+          "days": 20,
+          "views": 1364199,
+          "best": 83958,
+          "best_url": "https://x.com/dickiebush/status/2133572675008393292"
+        },
+        {
+          "handle": "@dharmesh",
+          "name": "dharmesh",
+          "hits": 40,
+          "days": 15,
+          "views": 782963,
+          "best": 150976,
+          "best_url": "https://x.com/dharmesh/status/2129339890928418949"
+        },
+        {
+          "handle": "@andrewchen",
+          "name": "andrew chen",
+          "hits": 18,
+          "days": 10,
+          "views": 435153,
+          "best": 56914,
+          "best_url": "https://x.com/andrewchen/status/2128525140560588960"
+        }
+      ]
     }
   },
   "board_features": {
